@@ -1,0 +1,451 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0757dc">
+<title>آموزش افتتاح حساب بلو بانک و بلو جونیور | کد معرف SFQL6I</title>
+<meta name="description" content="آموزش تصویری و مرحله به مرحله افتتاح حساب رایگان بلوبانک و بلوجونیور همراه با کد معرف SFQL6I. راهنمای ثبت نام و دریافت کارت بلوجونیور.">
+<meta name="keywords" content="بلوبانک, بلوجونیور, کد معرف بلوبانک, SFQL6I, آموزش افتتاح حساب بلو">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --blue:#0757dc;
+  --dark:#102a56;
+  --light:#eef5ff;
+  --text:#253858;
+  --muted:#75849c;
+  --white:#fff;
+  --green:#12a878;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  font-family:'Vazirmatn',sans-serif;
+  background:#f5f8fe;
+  color:var(--text);
+  line-height:2;
+}
+a {text-decoration:none;color:inherit}
+.container {width:min(1100px,92%);margin:auto}
+header {
+  background:rgba(255,255,255,.92);
+  border-bottom:1px solid #e8eef8;
+  position:sticky;top:0;z-index:10;
+  backdrop-filter:blur(15px);
+}
+.nav {
+  height:75px;display:flex;
+  align-items:center;justify-content:space-between;
+}
+.logo {font-weight:900;color:var(--blue);font-size:21px}
+.logo span {color:var(--dark)}
+.nav-link {
+  font-size:13px;font-weight:600;
+  color:var(--muted);margin-right:20px;
+}
+.hero {
+  position:relative;overflow:hidden;
+  padding:85px 20px 75px;text-align:center;
+  background:linear-gradient(135deg,#063da9,#0879f9);
+  color:white;
+}
+.hero:before,.hero:after {
+  content:"";position:absolute;border-radius:50%;
+  background:rgba(255,255,255,.07);
+}
+.hero:before {width:350px;height:350px;top:-180px;right:-80px}
+.hero:after {width:280px;height:280px;bottom:-180px;left:-50px}
+.hero-content {position:relative;z-index:1}
+.hero-tag {
+  display:inline-block;padding:5px 17px;
+  border:1px solid #ffffff50;border-radius:50px;
+  font-size:12px;margin-bottom:20px;
+  background:#ffffff15;
+}
+.hero h1 {
+  font-size:clamp(27px,5vw,43px);
+  font-weight:900;line-height:1.6;
+  margin-bottom:15px;
+}
+.hero p {color:#e0edff;font-size:15px;max-width:650px;margin:auto}
+.hero-buttons {
+  display:flex;justify-content:center;gap:12px;
+  flex-wrap:wrap;margin-top:30px;
+}
+.btn {
+  display:inline-flex;align-items:center;
+  justify-content:center;gap:8px;
+  padding:11px 23px;border-radius:12px;
+  font-family:inherit;font-weight:700;
+  font-size:14px;cursor:pointer;border:none;
+  transition:.2s;
+}
+.btn:hover {transform:translateY(-3px)}
+.btn-white {background:white;color:var(--blue)}
+.btn-outline {border:1px solid #ffffff80;color:white}
+.main {padding:45px 0 70px}
+.ref-card {
+  background:white;border:1px solid #e4edfa;
+  border-radius:20px;padding:25px;
+  display:flex;align-items:center;
+  justify-content:space-between;gap:20px;
+  box-shadow:0 10px 35px #174c9c0b;
+  margin-top:-80px;position:relative;z-index:2;
+}
+.ref-card h2 {font-size:17px;color:var(--dark)}
+.ref-card p {font-size:12px;color:var(--muted)}
+.ref-code {
+  display:flex;align-items:center;gap:10px;
+  background:#edf4ff;padding:9px 10px 9px 18px;
+  border-radius:12px;border:1px dashed #91b9f5;
+}
+.ref-code strong {
+  direction:ltr;letter-spacing:2px;
+  color:var(--blue);font-size:20px;
+}
+.copy-btn {
+  background:var(--blue);color:white;
+  border:0;border-radius:9px;padding:8px 13px;
+  font-family:inherit;cursor:pointer;font-weight:700;
+}
+.section-title {text-align:center;margin:55px 0 28px}
+.section-title h2 {font-size:25px;color:var(--dark);font-weight:900}
+.section-title p {font-size:13px;color:var(--muted);margin-top:5px}
+.notice {
+  display:flex;gap:15px;align-items:flex-start;
+  background:#fff8e9;border:1px solid #f5dfad;
+  padding:20px;border-radius:16px;margin-top:35px;
+}
+.notice-icon {
+  width:40px;height:40px;flex-shrink:0;
+  display:grid;place-items:center;
+  background:#ffedc5;border-radius:12px;font-size:20px;
+}
+.notice strong {color:#94630b;font-size:14px}
+.notice p {font-size:13px;color:#846b3e;margin-top:4px}
+.steps {
+  display:grid;grid-template-columns:repeat(2,1fr);
+  gap:15px;
+}
+.step {
+  background:white;border:1px solid #e9eff8;
+  border-radius:16px;padding:20px;
+  display:flex;gap:15px;
+  transition:.2s;
+}
+.step:hover {
+  border-color:#a9c8fb;
+  transform:translateY(-3px);
+  box-shadow:0 8px 25px #0b54bb0c;
+}
+.number {
+  flex-shrink:0;width:38px;height:38px;
+  border-radius:12px;background:#eaf2ff;
+  color:var(--blue);display:grid;
+  place-items:center;font-weight:900;
+}
+.step h3 {font-size:14px;color:var(--dark);margin-bottom:3px}
+.step p {font-size:12px;color:var(--muted);line-height:2}
+.step a {color:var(--blue);font-weight:700}
+.junior {
+  margin-top:60px;padding:30px;
+  border-radius:22px;
+  background:linear-gradient(135deg,#102f6e,#0877e9);
+  color:white;
+}
+.junior .section-title {margin:0 0 25px}
+.junior .section-title h2 {color:white}
+.junior .section-title p {color:#d1e4ff}
+.junior .step {
+  background:#ffffff12;
+  border-color:#ffffff20;
+}
+.junior .step h3 {color:white}
+.junior .step p {color:#d3e3ff}
+.junior .number {background:#ffffff20;color:white}
+.junior .steps {gap:12px}
+.final-cta {
+  margin-top:40px;text-align:center;
+  background:white;border:1px solid #e7eef9;
+  border-radius:20px;padding:30px 20px;
+}
+.final-cta h2 {color:var(--dark);font-size:22px}
+.final-cta p {font-size:13px;color:var(--muted);margin:8px 0 20px}
+.download {
+  background:var(--blue);color:white;
+  padding:13px 27px;border-radius:12px;
+  display:inline-block;font-size:14px;font-weight:800;
+}
+footer {
+  text-align:center;padding:25px 10px;
+  background:#102a56;color:#c5d5ef;font-size:12px;
+}
+footer strong {color:white}
+@media(max-width:650px) {
+  .nav {height:65px}
+  .nav-link {display:none}
+  .hero {padding:65px 15px 85px}
+  .ref-card {margin-top:-55px;flex-direction:column;text-align:center}
+  .steps {grid-template-columns:1fr}
+  .junior {padding:22px 15px}
+  .step {padding:16px}
+  .section-title h2 {font-size:21px}
+  .ref-code {width:100%;justify-content:space-between}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#">بلو<span>آموز</span></a>
+    <nav>
+      <a class="nav-link" href="#blubank">افتتاح بلوبانک</a>
+      <a class="nav-link" href="#junior">بلوجونیور</a>
+      <a class="nav-link" href="#download">دانلود برنامه</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="hero-tag">راهنمای کامل و مرحله به مرحله</span>
+    <h1>آموزش افتتاح حساب<br>بلو بانک و بلو جونیور</h1>
+    <p>
+      آموزش ثبت نام رایگان و افتتاح حساب در بلوبانک
+      و بلوجونیور همراه با کد معرف اختصاصی
+    </p>
+    <div class="hero-buttons">
+      <a class="btn btn-white" href="#blubank">آموزش افتتاح حساب</a>
+      <a class="btn btn-outline" href="#junior">آموزش بلوجونیور</a>
+    </div>
+  </div>
+</section>
+
+<main class="container main">
+
+  <div class="ref-card">
+    <div>
+      <h2>🎁 کد معرف بلوبانک و بلوجونیور</h2>
+      <p>کد معرف را هنگام ثبت نام وارد کنید.</p>
+    </div>
+    <div class="ref-code">
+      <strong id="refCode">SFQL6I</strong>
+      <button class="copy-btn" onclick="copyCode()">کپی کد</button>
+    </div>
+  </div>
+
+  <div class="notice">
+    <div class="notice-icon">💡</div>
+    <div>
+      <strong>نکته مهم برای دریافت کارت بلوجونیور</strong>
+      <p>
+        اگر قصد دریافت کارت مخصوص بلوجونیور را دارید،
+        ابتدا پدر یا مادر شما باید در بلوبانک ثبت نام کنند.
+        بنابراین اول مراحل افتتاح حساب بلوبانک را برای
+        پدر یا مادرتان انجام دهید و سپس حساب فرزند را بسازید.
+      </p>
+    </div>
+  </div>
+
+  <section id="blubank">
+    <div class="section-title">
+      <h2>🏦 مراحل افتتاح حساب بلوبانک</h2>
+      <p>برای افتتاح حساب، مراحل زیر را به ترتیب انجام دهید.</p>
+    </div>
+
+    <div class="steps">
+
+      <article class="step">
+        <div class="number">۱</div>
+        <div>
+          <h3>نصب اپلیکیشن</h3>
+          <p>ابتدا اپلیکیشن بلوبانک را از وب سایت رسمی دانلود و نصب کنید. همچنین می‌توانید از بازار یا مایکت دریافت کنید.</p>
+          <a href="https://blubank.com/download/" target="_blank" rel="noopener">دانلود اپلیکیشن ←</a>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۲</div>
+        <div>
+          <h3>ثبت نام</h3>
+          <p>وارد اپلیکیشن شوید و شماره تلفن همراه خود را وارد کنید. سپس کد تأییدی را که برای شما پیامک می‌شود وارد کنید.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۳</div>
+        <div>
+          <h3>ثبت کد معرف SFQL6I</h3>
+          <p>کد معرف SFQL6I را در قسمت مربوطه وارد کنید و فرآیند افتتاح حساب را ادامه دهید. توجه کنید کد معرف فقط هنگام ثبت نام قابل وارد کردن است.</p>
+          <a href="#refCode">کپی کد معرف ↑</a>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۴</div>
+        <div>
+          <h3>اطلاعات شخصی</h3>
+          <p>کد ملی و تاریخ تولد خود را وارد کنید. اطلاعات باید دقیقاً مطابق مشخصات ثبت شده در مدارک هویتی شما باشد.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۵</div>
+        <div>
+          <h3>نام کاربری و رمز عبور</h3>
+          <p>یک نام کاربری و رمز عبور مناسب انتخاب کنید تا در دفعات بعد برای ورود به اپلیکیشن از آن استفاده کنید.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۶</div>
+        <div>
+          <h3>ارسال مدارک</h3>
+          <p>از کارت ملی خود عکس بگیرید یا آن را اسکن کنید. اگر کارت ملی قدیمی دارید، تاریخ انقضا و کد پیگیری درخواست کارت ملی هوشمند را نیز وارد کنید.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۷</div>
+        <div>
+          <h3>احراز هویت</h3>
+          <p>چهره خود را در شرایطی که شئونات اسلامی رعایت شده و چهره مشخص باشد، نشان دهید. سپس عبارت نمایش داده شده توسط بلوبانک را ضبط و ارسال کنید.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۸</div>
+        <div>
+          <h3>تأیید نهایی حساب</h3>
+          <p>پس از بررسی اطلاعات، در صورت تأیید درخواست، حداکثر تا چند ساعت پیامک اطلاع‌رسانی برای شما ارسال خواهد شد.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="junior" id="junior">
+    <div class="section-title">
+      <h2>💳 آموزش افتتاح حساب بلوجونیور</h2>
+      <p>مراحل ساخت حساب فرزند و درخواست کارت بلوجونیور</p>
+    </div>
+
+    <div class="steps">
+
+      <article class="step">
+        <div class="number">۱</div>
+        <div>
+          <h3>ورود به بلوبانک والدین</h3>
+          <p>وارد اپلیکیشن بلوبانک پدر یا مادر خود شوید.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۲</div>
+        <div>
+          <h3>ورود به بخش جونیور</h3>
+          <p>در صفحه اصلی برنامه، از قسمت بالا سمت چپ وارد بخش جونیور شوید.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۳</div>
+        <div>
+          <h3>افزودن فرزند</h3>
+          <p>گزینه افزودن فرزند را انتخاب کنید تا مراحل افتتاح حساب آغاز شود.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۴</div>
+        <div>
+          <h3>پذیرش شرایط</h3>
+          <p>شرایط و قوانین نمایش داده شده را مطالعه و تأیید کنید و روی ادامه کلیک کنید.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۵</div>
+        <div>
+          <h3>وارد کردن کد معرف</h3>
+          <p>کد معرف SFQL6I را در قسمت مربوطه وارد کنید.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۶</div>
+        <div>
+          <h3>ثبت کد ملی فرزند</h3>
+          <p>کد ملی فرزند را وارد کنید. حساب بلوجونیور مخصوص افراد زیر ۱۸ سال است.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۷</div>
+        <div>
+          <h3>ارسال تصویر شناسنامه</h3>
+          <p>تصویر شناسنامه فرزند را مطابق راهنمای اپلیکیشن اسکن و ارسال کنید.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="number">۸</div>
+        <div>
+          <h3>انتخاب و درخواست کارت</h3>
+          <p>تبریک! پس از تکمیل مراحل و تأیید اطلاعات، می‌توانید کارت بلوجونیور را انتخاب و درخواست کنید.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="final-cta" id="download">
+    <h2>آماده افتتاح حساب هستید؟ 🚀</h2>
+    <p>اپلیکیشن بلوبانک را از وب سایت رسمی دریافت کنید و مراحل ثبت نام را آغاز کنید.</p>
+    <a class="download" href="https://blubank.com/download/" target="_blank" rel="noopener">
+      دانلود بلوبانک از سایت رسمی
+    </a>
+    <p style="margin-top:15px">کد معرف شما: <strong style="color:#0757dc;direction:ltr;display:inline-block">SFQL6I</strong></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© تمامی حقوق این راهنمای آموزشی محفوظ است.</p>
+  <p><strong>amoozeshblubank.github.io</strong></p>
+  <p>این صفحه یک راهنمای آموزشی مستقل است و وب سایت رسمی بانک نیست.</p>
+</footer>
+
+<script>
+function copyCode() {
+  const code = "SFQL6I";
+  const btn = document.querySelector(".copy-btn");
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(code).then(() => {
+      btn.textContent = "کپی شد ✓";
+      setTimeout(() => btn.textContent = "کپی کد", 2000);
+    });
+  } else {
+    const input = document.createElement("textarea");
+    input.value = code;
+    document.body.appendChild(input);
+    input.select();
+    document.execCommand("copy");
+    input.remove();
+    btn.textContent = "کپی شد ✓";
+    setTimeout(() => btn.textContent = "کپی کد", 2000);
+  }
+}
+</script>
+
+</body>
+</html>
+  
